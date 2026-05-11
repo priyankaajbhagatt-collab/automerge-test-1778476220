@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: automerge-test-1778476220
+  description: Testing auto-merge
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/automerge-test-1778476220
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - spring-boot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: commerce-orderas
